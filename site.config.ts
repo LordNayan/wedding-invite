@@ -17,25 +17,25 @@
 export const siteConfig = {
   /* ---------- Browser tab / social sharing ---------- */
   meta: {
-    title: "Nayan & Natasha — Our Forever Begins Together",
+    title: "Dheeraj & Mansi — Our Forever Begins Together",
     description:
-      "Celebrate the wedding of Nayan & Natasha — 9th January, 2027, Kottayam, Kerala.",
+      "Celebrate the wedding of Dheeraj & Mansi — 9th January, 2027, Kottayam, Kerala.",
     // OG-specific overrides (used for WhatsApp / iMessage / social previews)
-    ogTitle: "You're Invited 💍 Nayan & Natasha's Wedding",
+    ogTitle: "You're Invited 💍 Dheeraj & Mansi's Wedding",
     ogDescription:
-      "Join us as we celebrate the wedding of Nayan & Natasha — 24th–25th October, 2026 · JMD Resort, Mandav.",
+      "Join us as we celebrate the wedding of Dheeraj & Mansi — 26th–27th January, 2026 · The Palmira Green Resort, Gwalior.",
     ogImage: "/assets/og-image.jpg",
-    siteName: "Nayan & Natasha",
+    siteName: "Dheeraj & Mansi",
   },
 
   /* ---------- Global identity ---------- */
   couple: {
     // Used in the big script heading on the hero (rendered as one word).
-    scriptName: "Nayan Weds Natasha",
-    monogramText: "N&N",
+    scriptName: "Dheeraj Weds Mansi",
+    monogramText: "D&M",
     monogramImageGanesh: "/assets/ganesh.webp",
     monogramImage: "/assets/monogram.png",
-    initials: "N | N",
+    initials: "D | M",
   },
 
   /* ---------- Background music ---------- */
@@ -60,18 +60,18 @@ export const siteConfig = {
     backgroundImage: "/assets/hero-bg.webp",
     kicker: "WE ARE GETTING MARRIED",
     saveTheDate: "SAVE THE DATE",
-    dateLine: "24th-25th October, 2026",
-    location: "JMD Resort, Mandav",
+    dateLine: "26th–27th January, 2026",
+    location: "The Palmira Green Resort, Gwalior",
   },
 
   /* ---------- Countdown ---------- */
   countdown: {
     // ISO date/time of the wedding (local). Drives the live countdown.
-    targetDate: "2026-10-24T15:00:00+05:30",
+    targetDate: "2027-01-27T21:00:00+05:30",
     heading: "THE COUNTDOWN BEGINS",
     footnote: "Until our forever begins",
-    thankYou: "This day is even more special with my lovely Bua <strong>Shobha Choudhary</strong> & <strong>Dinesh</strong> Jijaji, and awesome sister <strong>Tanvi</strong> & <strong>Yogesh</strong> Jija by our side.",
-    thankYou1: "Awaiting your presence<br /><strong>Devanshu</strong> & <strong>Manish</strong><br /><strong>Mr. Tanishq</strong> & <strong>Mrs. Anisha</strong><br /><strong>Parth</strong> & <strong>Ruhansh</strong>",
+    thankYou: "This day is even more special with my lovely Bua <strong>Sapna Lakhwani</strong> & <strong>Pappan</strong> Jijaji",
+    thankYou1: "Awaiting your presence<br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
     familyNames: "Lakhwani Parivaar, Karda Parivaar, Puruswani Parivaar, Mirchandani Parivaar, Choudhary Parivaar, Sewani Parivaar, Hariyani Parivaar & Kuldeep Parivaar"
   },
 
@@ -82,20 +82,20 @@ export const siteConfig = {
     heading: "Introducing the families",
     closing: ["Raised with love,", "united by destiny,", "together forever"],
     groom: {
-      name: "Nayan",
+      name: "Dheeraj",
       relationLabel: "S/o",
       relationLabel1: "With Special Blessings of",
-      parents: "Mr. Bhajan & Mrs. Sapna Lakhwani",
-      parents1: "Mr. Mahesh & Mrs. Kamya Lakhwani",
-      siblingLabel: "Blessings from Heaven",
-      siblings: ["Lt. Shri Tikamdas", "Lt. Shrimati Rajkumari Lakhwani Ji"],
+      parents: "Mr. Anil & Late. Mrs. Roma Puruswani",
+      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani",
+      siblingLabel: "",
+      siblings: ["Mr.Jitendra Puruswani", "Mrs. Veena Puruswani"],
     },
     bride: {
-      name: "Natasha",
+      name: "Mansi",
       relationLabel: "D/o",
-      parents: "Mr. Bhushan & Mrs. Payal Pradhan",
+      parents: "Late. Mr. Satish Batra & Mrs. Kajal Batra",
       siblingLabel: "Blessings from Heaven",
-      siblings: ["Lt. Shri Rajendra", "Lt. Shrimati Rajeshree Pradhan Ji"],
+      siblings: ["Lt. Shri Bhagwandas", "Lt. Shrimati Maya Devi Batra Ji"],
     },
   },
 
@@ -125,11 +125,9 @@ export const siteConfig = {
     // Each card is a pre-designed image from the original deck.
     cards: [
       { image: "/assets/haldi.webp", title: "Haldi" },
-      { image: "/assets/cocktail.webp", title: "Cocktail" },
+      { image: "/assets/cocktail.webp", title: "Sangeet" },
       { image: "/assets/baraat.webp", title: "Baraat" },
-      { image: "/assets/phere.webp", title: "Phere" },
-      { image: "/assets/sufi.webp", title: "Sufi Night" },
-      { image: "/assets/after-party.webp", title: "After Party" },
+      { image: "/assets/phere.webp", title: "Phere" }
     ],
   },
 
@@ -139,12 +137,12 @@ export const siteConfig = {
     contentImage: "/assets/wedding-content.webp",
     eyebrow: "SCHEDULE OF EVENTS",
     subheading: "A CELEBRATION OF LOVE, FAITH & FOREVER",
-    dateLabel: "24th-25th October, 2026",
+    dateLabel: "26th–27th January, 2026",
     title: "Wedding",
     time: "3:00 PM",
     venueLabel: "Venue:",
-    venueName: "St. Joseph's Church Pushpagiri Kottayam",
-    venueMapUrl: "https://maps.app.goo.gl/F1RsPp6k4SX69nKL9?g_st=iw",
+    venueName: "The Palmira Green Resort, Gwalior",
+    venueMapUrl: "https://maps.app.goo.gl/KX492RCPAwDn5YcF7",
     verse: ["Therefore what God has joined together,", "let no one separate."],
     verseRef: "MATTHEW 19:6",
   },

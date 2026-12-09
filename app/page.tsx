@@ -14,8 +14,8 @@ const bg = (src: string) => ({ backgroundImage: `url('${src}')` });
 export default function Home() {
   return (
     <main>
-      <Envelope />
-      <MusicPlayer />
+      {/* <Envelope />
+      <MusicPlayer /> */}
       <SectionNav />
       <ScrollCue />
 
@@ -77,13 +77,13 @@ export default function Home() {
           </Reveal>
           <Reveal delay={200}>
             <div className="invitation__rule" />
-            <h2 className="invitation__family">The <strong>Lakhwani</strong> Family</h2>
+            <h2 className="invitation__family">The <strong>Puruswani</strong> Family</h2>
             <div className="invitation__rule" />
           </Reveal>
           <Reveal delay={300}>
             <p className="invitation__body">
               cordially invites you to celebrate the wedding of their beloved son{" "}
-              <em><strong>Nayan</strong></em> as he embarks on this beautiful journey of love,
+              <em><strong>Dheeraj</strong></em> as he embarks on this beautiful journey of love,
               togetherness, and lifelong companionship.
             </p>
           </Reveal>
@@ -194,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* ---------------- GIFTS ---------------- */}
-      <section id="s-gifts" className="section gifts">
+      {/* <section id="s-gifts" className="section gifts">
         <div className="section-inner">
           <Reveal>
             <p className="ornament">⤙ ❦ ⤚</p>
@@ -208,7 +208,7 @@ export default function Home() {
             <div className="heart" style={{ marginTop: "2rem" }}>♥</div>
           </Reveal>
         </div>
-      </section>
+      </section> */}
 
       {/* ---------------- RSVP ---------------- */}
       <section id="s-rsvp" className="section rsvp">
