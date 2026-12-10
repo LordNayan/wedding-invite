@@ -70,7 +70,7 @@ export const siteConfig = {
     targetDate: "2027-01-27T21:00:00+05:30",
     heading: "THE COUNTDOWN BEGINS",
     footnote: "Until our forever begins",
-    thankYou: "This day is even more special with my lovely Bua <strong>Sapna Lakhwani</strong> & <strong>Pappan</strong> Jijaji",
+    thankYou: "This day is even more special with my lovely Bua <strong>Sapna Lakhwani</strong> & <strong>Pappan</strong> Jijaji and sweet sister <strong>Dishani Makhija</strong> & <strong>Nitesh</strong> Jijaji",
     thankYou1: "Awaiting your presence<br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
     familyNames: "Lakhwani Parivaar, Karda Parivaar, Puruswani Parivaar, Mirchandani Parivaar, Choudhary Parivaar, Sewani Parivaar, Hariyani Parivaar & Kuldeep Parivaar"
   },
