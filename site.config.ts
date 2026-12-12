@@ -34,7 +34,7 @@ export const siteConfig = {
     scriptName: "Dheeraj Weds Mansi",
     monogramText: "D&M",
     monogramImageGanesh: "/assets/ganesh.webp",
-    monogramImage: "/assets/monogram.png",
+    monogramImage: "/assets/monogram.webp",
     initials: "D | M",
   },
 
