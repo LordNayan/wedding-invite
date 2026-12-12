@@ -114,7 +114,7 @@ export default function Home() {
               <p className="family-card__rel">{c.families.groom.relationLabel}</p>
               <p className="family-card__parents"><strong>{c.families.groom.parents}</strong></p>
               <p className="family-card__rel">{c.families.groom.relationLabel1}</p>
-              <p className="family-card__parents"><strong>{c.families.groom.parents1}</strong></p>
+              <p className="family-card__parents" style={{ whiteSpace: "pre-line" }}><strong>{c.families.groom.parents1}</strong></p>
               <p className="family-card__rel">{c.families.groom.siblingLabel}</p>
               <p className="family-card__sib"><strong>{c.families.groom.siblings.join(" & ")}</strong></p>
             </Reveal>

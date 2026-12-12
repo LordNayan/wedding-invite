@@ -71,8 +71,8 @@ export const siteConfig = {
     heading: "THE COUNTDOWN BEGINS",
     footnote: "Until our forever begins",
     thankYou: "This day is even more special with my lovely Bua <strong>Sapna Lakhwani</strong> & <strong>Pappan</strong> Jijaji and sweet sister <strong>Dishani Makhija</strong> & <strong>Nitesh</strong> Jijaji",
-    thankYou1: "Awaiting your presence<br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
-    familyNames: "Lakhwani Parivaar, Karda Parivaar, Puruswani Parivaar, Mirchandani Parivaar, Choudhary Parivaar, Sewani Parivaar, Hariyani Parivaar & Kuldeep Parivaar"
+    thankYou1: "Awaiting your presence<br /><strong>Mr. Loveleet & Mrs. Dimpy Puruswani</strong><br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
+    familyNames: ""
   },
 
   /* ---------- Families ---------- */
@@ -86,9 +86,9 @@ export const siteConfig = {
       relationLabel: "S/o",
       relationLabel1: "With Special Blessings of",
       parents: "Mr. Anil & Late. Mrs. Roma Puruswani",
-      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani",
-      siblingLabel: "",
-      siblings: ["Mr.Jitendra Puruswani", "Mrs. Veena Puruswani"],
+      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani\nMr.Jitendra Puruswani & Mrs. Veena Puruswani",
+      siblingLabel: "Blessings from Heaven",
+      siblings: ["Lt. Mr. Gopichand", "Lt. Mrs. Kavita Puruswani"],
     },
     bride: {
       name: "Mansi",
@@ -139,7 +139,7 @@ export const siteConfig = {
     time: "3:00 PM",
     venueLabel: "Venue:",
     venueName: "The Palmira Green Resort, Gwalior",
-    venueMapUrl: "https://maps.app.goo.gl/KX492RCPAwDn5YcF7",
+    venueMapUrl: "https://maps.app.goo.gl/natWGB5HznMN3iWa6",
     verse: ["Therefore what God has joined together,", "let no one separate."],
     verseRef: "MATTHEW 19:6",
   },
@@ -167,7 +167,7 @@ export const siteConfig = {
     successMessage: "Thank you! Your response has been noted with love.",
     footer: "Celebrate this new chapter with us.",
     directionsLabel: "GET DIRECTIONS",
-    jmdDirectionsUrl: "https://maps.app.goo.gl/KX492RCPAwDn5YcF7",
+    jmdDirectionsUrl: "https://maps.app.goo.gl/natWGB5HznMN3iWa6",
   },
 } as const;
 
