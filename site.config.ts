@@ -60,7 +60,7 @@ export const siteConfig = {
     backgroundImage: "/assets/hero-bg.webp",
     kicker: "WE ARE GETTING MARRIED",
     saveTheDate: "SAVE THE DATE",
-    dateLine: "26th–27th January, 2026",
+    dateLine: "227th January, 2026",
     location: "The Palmira Green Resort, Gwalior",
   },
 
