@@ -88,7 +88,7 @@ export const siteConfig = {
       parents: "Mr. Anil & Late. Mrs. Roma Puruswani",
       parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani\nMr.Jitendra Puruswani & Mrs. Veena Puruswani",
       siblingLabel: "Blessings from Heaven",
-      siblings: ["Lt. Mr. Gopichand", "Lt. Mrs. Kavita Puruswani"],
+      siblings: ["Lt. Mr. Gopichand", "Mrs. Kavita Puruswani"],
     },
     bride: {
       name: "Mansi",
@@ -134,7 +134,7 @@ export const siteConfig = {
     contentImage: "/assets/wedding-content.webp",
     eyebrow: "SCHEDULE OF EVENTS",
     subheading: "A CELEBRATION OF LOVE, FAITH & FOREVER",
-    dateLabel: "26th–27th January, 2026",
+    dateLabel: "27th January, 2026",
     title: "Wedding",
     time: "3:00 PM",
     venueLabel: "Venue:",

@@ -164,7 +164,7 @@ export default function StoryCarousel({ items }: { items: readonly GalleryItem[]
         .carousel__slide {
           position: relative;
           width: 100%;
-          aspect-ratio: 4 / 5;
+          aspect-ratio: 9 / 16;
           overflow: hidden;
           border-radius: 2px;
           outline: 1px solid rgba(185, 146, 78, 0.5);
