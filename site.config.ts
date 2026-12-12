@@ -71,7 +71,7 @@ export const siteConfig = {
     heading: "THE COUNTDOWN BEGINS",
     footnote: "Until our forever begins",
     thankYou: "This day is even more special with my lovely Bua <strong>Sapna Lakhwani</strong> & <strong>Pappan</strong> Jijaji and sweet sister <strong>Dishani Makhija</strong> & <strong>Nitesh</strong> Jijaji",
-    thankYou1: "Awaiting your presence<br /><strong>Mr. Loveleet & Mrs. Dimpy Puruswani</strong><br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
+    thankYou1: "Awaiting your presence<br /><strong>Mr. Loveleet & Mrs. Dimpy Puruswani</strong><br /><strong>Mr. Nayan & Mrs. Natasha Lakhwani</strong><br /><strong>Sanya</strong> & <strong>Vanshi</strong><br /><strong>Mahir</strong> & <strong>Jeet</strong><br /><strong>Oshan</strong>",
     familyNames: ""
   },
 
@@ -86,7 +86,7 @@ export const siteConfig = {
       relationLabel: "S/o",
       relationLabel1: "With Special Blessings of",
       parents: "Mr. Anil & Late. Mrs. Roma Puruswani",
-      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani\nMr.Jitendra Puruswani & Mrs. Veena Puruswani",
+      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani\nMr.Jitendra Puruswani & Mrs. Veena Puruswani\nMr. Prakash & Mrs. Rekha Nagrani",
       siblingLabel: "Blessings from Heaven",
       siblings: ["Lt. Mr. Gopichand", "Mrs. Kavita Puruswani"],
     },
