@@ -111,6 +111,9 @@ export const siteConfig = {
       { src: "/assets/story-2.webp", caption: "From craziness to forever" },
       { src: "/assets/story-3.webp", caption: "We wrote our story." },
       { src: "/assets/story-4.webp", caption: "One trip at a time" },
+      { src: "/assets/story-5.webp", caption: "A lifetime of togetherness" },
+      { src: "/assets/story-6.webp", caption: "Forever After" },
+    
     ],
   },
 
