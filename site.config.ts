@@ -85,15 +85,15 @@ export const siteConfig = {
       name: "Dheeraj",
       relationLabel: "S/o",
       relationLabel1: "With Special Blessings of",
-      parents: "Mr. Anil & Late. Mrs. Roma Puruswani",
-      parents1: "Mr. Ishwar Lal Nagrani & Mrs. Meena Nagrani\nMr.Jitendra Puruswani & Mrs. Veena Puruswani\nMr. Prakash & Mrs. Rekha Nagrani",
-      siblingLabel: "Blessings from Heaven",
-      siblings: ["Lt. Mr. Gopichand", "Mrs. Kavita Puruswani"],
+      parents: "Mr. Anil & Lt. Mrs. Roma Puruswani",
+      parents1: "Lt. Mr. Gopichand & Mrs. Kavita Puruswani\nMr. Ishwar Lal & Mrs. Meena Nagrani\nMr.Jitendra & Mrs. Veena Puruswani\nMr. Prakash & Mrs. Rekha Nagrani",
+      siblingLabel: "",
+      siblings: [],
     },
     bride: {
       name: "Mansi",
       relationLabel: "D/o",
-      parents: "Late. Mr. Satish Batra & Mrs. Kajal Batra",
+      parents: "Lt. Mr. Satish Batra & Mrs. Kajal Batra",
       siblingLabel: "Blessings from Heaven",
       siblings: ["Lt. Shri Bhagwandas", "Lt. Shrimati Maya Devi Batra Ji"],
     },
@@ -108,9 +108,7 @@ export const siteConfig = {
     // Gallery images (any number). caption shows as alt + optional overlay.
     gallery: [
       { src: "/assets/story-1.webp", caption: "Every journey led us here" },
-      { src: "/assets/story-3.webp", caption: "We wrote our story." },
       { src: "/assets/story-5.webp", caption: "A lifetime of togetherness" },
-      { src: "/assets/story-6.webp", caption: "Forever After" },
     
     ],
   },
