@@ -23,7 +23,7 @@ export const siteConfig = {
     // OG-specific overrides (used for WhatsApp / iMessage / social previews)
     ogTitle: "You're Invited 💍 Dheeraj & Mansi's Wedding",
     ogDescription:
-      "Join us as we celebrate the wedding of Dheeraj & Mansi — 26th–27th January, 2026 · The Palmira Green Resort, Gwalior.",
+      "Join us as we celebrate the wedding of Dheeraj & Mansi — 26th–27th January, 2027 · The Palmira Green Resort, Gwalior.",
     ogImage: "/assets/og-image.jpg",
     siteName: "Dheeraj & Mansi",
   },
@@ -60,7 +60,7 @@ export const siteConfig = {
     backgroundImage: "/assets/hero-bg.webp",
     kicker: "WE ARE GETTING MARRIED",
     saveTheDate: "SAVE THE DATE",
-    dateLine: "27th January, 2026",
+    dateLine: "27th January, 2027",
     location: "The Palmira Green Resort, Gwalior",
   },
 
@@ -133,7 +133,7 @@ export const siteConfig = {
     contentImage: "/assets/wedding-content.webp",
     eyebrow: "SCHEDULE OF EVENTS",
     subheading: "A CELEBRATION OF LOVE, FAITH & FOREVER",
-    dateLabel: "27th January, 2026",
+    dateLabel: "27th January, 2027",
     title: "Wedding",
     time: "3:00 PM",
     venueLabel: "Venue:",
